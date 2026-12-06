@@ -2,7 +2,7 @@
 
 <img src="./profile-assets/identity.svg" alt="Adel Eid — Creative Developer. Design-led software, local-first tools, open source." width="100%">
 
-[Studio](https://ipgraphic.com) · [LinkedIn](https://www.linkedin.com/in/adelead/) · [Design portfolio](https://www.instagram.com/adeleid.studio/) · [Repositories](https://github.com/Adeleid?tab=repositories)
+[LinkedIn](https://www.linkedin.com/in/adelead/) · [Design portfolio](https://www.instagram.com/adeleid.studio/) · [Repositories](https://github.com/Adeleid?tab=repositories)
 
 </div>
 
@@ -48,8 +48,6 @@ Additional work: [PDF image export — LitheXPDF #8](https://github.com/FahadiF/
 | Development workflow | Git, GitHub, automated testing, CI, documentation |
 
 ## Connect
-
-I run [IP Graphic Solutions](https://ipgraphic.com), where design and software meet real business needs.
 
 Explore my [public projects](https://github.com/Adeleid?tab=repositories), connect on [LinkedIn](https://www.linkedin.com/in/adelead/), or see my [creative work](https://www.instagram.com/adeleid.studio/).
 
