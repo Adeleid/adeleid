@@ -1,72 +1,58 @@
-# [Start Bootstrap - Agency](https://startbootstrap.com/themes/agency/)
+<div align="center">
 
-[Agency](https://startbootstrap.com/themes/agency/) is a one page, agency portfolio theme built with [Bootstrap](https://getbootstrap.com/) created by [Start Bootstrap](https://startbootstrap.com/). This theme features several content sections, a responsive portfolio grid, modal windows for each portfolio item, and a working PHP based contact form.
+<img src="./profile-assets/identity.svg" alt="Adel Eid — Creative Developer. Design-led software, local-first tools, open source." width="100%">
 
-## Preview
+[Studio](https://ipgraphic.com) · [LinkedIn](https://www.linkedin.com/in/adelead/) · [Design portfolio](https://www.instagram.com/adeleid.studio/) · [Repositories](https://github.com/Adeleid?tab=repositories)
 
-[![Agency Preview](https://startbootstrap.com/assets/img/screenshots/themes/agency.png)](https://startbootstrap.github.io/startbootstrap-agency/)
-
-**[View Live Preview](https://startbootstrap.github.io/startbootstrap-agency/)**
-
-## Status
-
-[![GitHub license](https://img.shields.io/badge/license-MIT-blue.svg)](https://raw.githubusercontent.com/StartBootstrap/startbootstrap-agency/master/LICENSE)
-[![npm version](https://img.shields.io/npm/v/startbootstrap-agency.svg)](https://www.npmjs.com/package/startbootstrap-agency)
-[![Build Status](https://travis-ci.org/StartBootstrap/startbootstrap-agency.svg?branch=master)](https://travis-ci.org/StartBootstrap/startbootstrap-agency)
-[![dependencies Status](https://david-dm.org/StartBootstrap/startbootstrap-agency/status.svg)](https://david-dm.org/StartBootstrap/startbootstrap-agency)
-[![devDependencies Status](https://david-dm.org/StartBootstrap/startbootstrap-agency/dev-status.svg)](https://david-dm.org/StartBootstrap/startbootstrap-agency?type=dev)
-
-## Download and Installation
-
-To begin using this template, choose one of the following options to get started:
-
-- [Download the latest release on Start Bootstrap](https://startbootstrap.com/themes/agency/)
-- Install using npm: `npm i startbootstrap-agency`
-- Clone the repo: `git clone https://github.com/StartBootstrap/startbootstrap-agency.git`
-- [Fork, Clone, or Download on GitHub](https://github.com/StartBootstrap/startbootstrap-agency)
-
-## Usage
-
-### Basic Usage
-
-After downloading, simply edit the HTML and CSS files included with `dist` directory. These are the only files you need to worry about, you can ignore everything else! To preview the changes you make to the code, you can open the `index.html` file in your web browser.
-
-### Advanced Usage
-
-Clone the source files of the theme and navigate into the theme's root directory. Run `npm install` and then run `npm start` which will open up a preview of the template in your default browser, watch for changes to core template files, and live reload the browser when changes are saved. You can view the `package.json` file to see which scripts are included.
-
-#### npm Scripts
-
-- `npm run build` builds the project - this builds assets, HTML, JS, and CSS into `dist`
-- `npm run build:assets` copies the files in the `src/assets/` directory into `dist`
-- `npm run build:pug` compiles the Pug located in the `src/pug/` directory into `dist`
-- `npm run build:scripts` brings the `src/js/scripts.js` file into `dist`
-- `npm run build:scss` compiles the SCSS files located in the `src/scss/` directory into `dist`
-- `npm run clean` deletes the `dist` directory to prepare for rebuilding the project
-- `npm run start:debug` runs the project in debug mode
-- `npm start` or `npm run start` runs the project, launches a live preview in your default browser, and watches for changes made to files in `src`
-
-You must have npm installed in order to use this build environment.
-
-## Bugs and Issues
-
-Have a bug or an issue with this template? [Open a new issue](https://github.com/StartBootstrap/startbootstrap-agency/issues) here on GitHub or leave a comment on the [theme overview page at Start Bootstrap](https://startbootstrap.com/themes/agency/).
+</div>
 
 ## About
 
-Start Bootstrap is an open source library of free Bootstrap themes and templates. All of the free themes and templates on Start Bootstrap are released under the MIT license, which means you can use them for any purpose, even for commercial projects.
+I'm Adel Eid, a creative developer based in Kuwait, working at the intersection of software engineering, visual design, and AI-assisted workflows.
 
-- <https://startbootstrap.com>
-- <https://twitter.com/SBootstrap>
+I build practical tools for creative teams and businesses, with a focus on thoughtfully designed interfaces, Arabic-first experiences, and local-first software. I also contribute to open-source projects through targeted fixes, features, tests, and documentation.
 
-Start Bootstrap was created by and is maintained by **[David Miller](http://davidmiller.io/)**.
+**Focus:** Web applications · UI/UX · AI tooling · Developer experience · Open source
 
-- <http://davidmiller.io>
-- <https://twitter.com/davidmillerskt>
-- <https://github.com/davidtmiller>
+## Selected projects
 
-Start Bootstrap is based on the [Bootstrap](https://getbootstrap.com/) framework created by [Mark Otto](https://twitter.com/mdo) and [Jacob Thorton](https://twitter.com/fat).
+| Project | What it does | Focus |
+| :-- | :-- | :-- |
+| [Workspace Dashboard](https://github.com/Adeleid/workspace-dashboard-local) | Private, Arabic-first project archive with asset previews, version tracking, notes, and search. | Local-first · RTL |
+| [Open Carrusel Codex CLI PRO](https://github.com/Adeleid/open-carrusel-codex-CLI-PRO) | AI-assisted carousel design studio with editable slides, typography controls, and export workflows. | Next.js · React · TypeScript |
+| [Content Engine PRO](https://github.com/Adeleid/content-engine-codex-PRO) | Brand-aware Arabic content production workspace powered by Codex CLI. | Creative automation · RTL |
+| [Open Carrusel AE](https://github.com/Adeleid/open-carrusel-main-AE) | Customized edition of a local AI carousel editor with Claude integration and PNG export. | React · TypeScript |
+| [Codenotch V.1 Pro](https://github.com/Adeleid/Codenotch---V.1-pro) | Maintained derivative of a macOS usage monitor for AI coding assistants. | Swift · macOS |
 
-## Copyright and License
+## Open-source contributions
 
-Copyright 2013-2020 Start Bootstrap LLC. Code released under the [MIT](https://github.com/StartBootstrap/startbootstrap-agency/blob/master/LICENSE) license.
+Selected contributions accepted and merged by upstream maintainers:
+
+| Repository | Contribution | Status |
+| :-- | :-- | :-- |
+| [Edge Voice Assistant](https://github.com/FahadiF/Edge-Voice-Assistant) | [Open desktop pages directly from the CLI — #9](https://github.com/FahadiF/Edge-Voice-Assistant/pull/9) | Merged |
+| [Edge Voice Assistant](https://github.com/FahadiF/Edge-Voice-Assistant) | [Fix offline loading after pinned model prefetch — #10](https://github.com/FahadiF/Edge-Voice-Assistant/pull/10) | Merged |
+
+Additional work: [PDF image export — LitheXPDF #8](https://github.com/FahadiF/LitheXPDF/pull/8) · [Dubbing tempo — Nisme #4](https://github.com/Sardorcoderr/Nisme/pull/4) · [Local document retrieval — EVA #8](https://github.com/FahadiF/Edge-Voice-Assistant/issues/8)
+
+[View all pull requests](https://github.com/pulls?q=is%3Apr+author%3AAdeleid)
+
+## Technologies
+
+| Area | Tools |
+| :-- | :-- |
+| Frontend | React, Next.js, TypeScript, JavaScript, Tailwind CSS |
+| Backend & data | PHP, Python, Node.js, SQLite, MariaDB |
+| AI & creative tooling | Codex CLI, Claude Code, local AI workflows, retrieval systems |
+| Product design | UI/UX, design systems, Arabic typography, RTL interfaces |
+| Development workflow | Git, GitHub, automated testing, CI, documentation |
+
+## Connect
+
+I run [IP Graphic Solutions](https://ipgraphic.com), where design and software meet real business needs.
+
+Explore my [public projects](https://github.com/Adeleid?tab=repositories), connect on [LinkedIn](https://www.linkedin.com/in/adelead/), or see my [creative work](https://www.instagram.com/adeleid.studio/).
+
+---
+
+<sub>Repository note: this profile repository also contains a historical Start Bootstrap Agency site. Its original [documentation and credits](./docs/legacy-agency.md) are preserved.</sub>
